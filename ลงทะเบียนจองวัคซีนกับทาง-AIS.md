@@ -33,4 +33,12 @@
 Trello: [[สามารถกดดูการแตกงานได้ที่นี่](https://trello.com/b/H9fDHdwZ/final-sdtp)]
 
 # Acceptance Testing
+| Case No | Case Name | Input | Expected Result | Test Result |
+| :-----------: | :-----------: | :-----------: | :-----------: | :-----------: |
+| 1 | ใส่เบอร์โทรศัพท์ปกติ | { phone: "0834256451" } | { "200": "Data Create" }  | PASS |
+| 2 | ใส่เบอร์โทรศัพท์ผิดปกติ 1 | { phone: "xxxxxxxxxx" } | { "400": "Invalid Parameter" }  | FAIL |
+| 3 | ใส่เบอร์โทรศัพท์ผิดปกติ 2 | { phone: "xxx" } | { "400": "Invalid Parameter" }  | FAIL |
+| 4 | ใส่เบอร์โทรศัพท์ผิดปกติ 3 | { phone: "" } | { "404": "Can not Get" }  | PASS |
+| 5 | ใส่เบอร์โทรศัพท์ผิดปกติ 4 | { phone: "@'a123xzc" } | { "400": "Invalid Parameter" }  | FAIL |
+
 
