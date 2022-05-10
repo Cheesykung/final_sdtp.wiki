@@ -30,4 +30,4 @@
 รับ parameters ตัวแปร `number` ผ่านทาง URL โดยจะเป็นตัวเลขเบอร์โทรศัทพ์ของผู้สมัคร
 
 # การแตกงาน
-Trello: [[สามารถกดดูการแตกงงานได้ที่นี่](https://trello.com/invite/b/H9fDHdwZ/584e9d92e8b92262f7f77e1ae6d74d60/final-sdtp)]
+Trello: [[สามารถกดดูการแตกงงานได้ที่นี่](https://trello.com/b/H9fDHdwZ/final-sdtp)]
